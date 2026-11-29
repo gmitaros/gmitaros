@@ -24,14 +24,16 @@
 </a>
 </p>
 
-<h3 align="left">
-🚀 I'm a passionate software engineer focused on backend systems, distributed architectures, and real-time data processing.  
-From building high-performance microservices to optimizing cloud-native solutions, I enjoy creating scalable systems that solve real-world problems.
-</h3>
+I’m an Engineering Manager and Senior Software Engineer focused on Java, Spring Boot, distributed systems, and event-driven architecture. I use agentic development workflows and the Model Context Protocol (MCP) in day-to-day development and testing.
+
+## Projects
+
+- **[PixChoice](https://pixchoice.com)** · A SaaS project for photography workflows.
+- **[KleidiFlow](https://kleidiflow.com)** · A property management SaaS concept for small accommodation businesses.
+- **[QR Ordering Platform](https://qr.mitaros.gr)** · An ordering platform for restaurants, cafés, and beach bars. Guests scan a QR code to browse the menu and order from their table or service point.
 
 <h3 align="left">Rapid Fire</h3>
 
-- 💼 I'm currently working on: **🚀 Building [PixChoice](https://pixchoice.com)**
 - 🌱 I'm currently learning: **📚 React and modern frontend architecture — keeping up to date with agentic coding and Codex workflows**
 - 💬 Ask me about: **💡 Java, Spring Boot, Kafka, JavaScript, React, MongoDB, REST APIs, and distributed systems**
 - ⚡ Fun fact: **🎢 I once built a system that processed over 15 million Kafka messages per day handling bets in real-time. When I'm not optimizing systems, I'm learning Spanish and exploring ways to build scalable SaaS products.**
